@@ -1,4 +1,4 @@
- ##Medical Store Management System – Project Description
+ **Medical Store Management System – Project Description
 
 A Medical Store Management System is a software application designed to manage and automate the daily operations of a medical store or pharmacy. It helps pharmacists and store owners maintain medicine records, manage stock, process customer purchases, generate bills, and track sales efficiently.
 
